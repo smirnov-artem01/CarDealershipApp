@@ -1,0 +1,12 @@
+# Скомпилированные файлы
+CarDealership
+*.o
+
+# Xcode
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+DerivedData/
+
+# macOS
+.DS_Store
